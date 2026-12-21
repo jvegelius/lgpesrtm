@@ -85,9 +85,8 @@ simulate_tac <- function(t_obs, cr_true, r1, k2, k2a, var_prop) {
 #'   Each additional k2a predictor contributes a full common-grid curve.
 #'   Mu_beta_k2a uses this same ordering.
 #'
-#'   The regression response is the backward difference of observed ct.
-#'   Both TACs are smoothed with stats::smooth.spline() for construction of
-#'   the regression design. The working residual covariance uses wt and wr;
+#'   The regression response is the backward difference of observed ct. 
+#'   The working residual covariance uses wt and wr;
 #'   uncertainty from estimating the smoothers is not explicitly propagated.
 #'   theta1 and theta_nu remain fixed during fitting.
 #' @return A list containing:
